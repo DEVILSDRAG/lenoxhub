@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("b1.jpg") no-repeat center -200% fixed;
+    background-size: cover;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Top title */
+header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+/* TITLE STYLE */
+#main-title {
+    font-size: 4rem;
+    font-weight: 800; 
+    font-family: "Manrope", sans-serif;
+    margin: 0;
+    padding: 20px;
+    letter-spacing: -1px;
+}
+
+/* Hamburger menu (three dots) */
+#menu-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 2.2rem;
+    cursor: pointer;
+    user-select: none;
+    z-index: 1000;
+}
+
+/* Sidebar (hidden by default) */
+#sidebar {
+    position: fixed;
+    left: -250px; /* Hidden */
+    top: 0;
+    width: 250px;
+    height: 100%;
+    
+    /* Transparent glass background */
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(12px);
+    
+    display: flex;
+    flex-direction: column;
+    padding-top: 80px;
+
+    transition: left 0.3s ease;
+    
+    /* Remove outline + border */
+    border: none;
+    outline: none;
+
+    /* Soft rounded corners */
+    border-radius: 20px;
+
+    z-index: 900;
+}
+
+#sidebar button {
+    background: #333;
+    border: none;
+    padding: 15px;
+    margin: 10px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+#sidebar button:hover {
+    background: #444;
+}
+
+/* Main content */
+main {
+    text-align: center;
+    padding: 40px;
+}
+
+#quote-box {
+    font-size: 2rem;
+    margin: 30px 0;
+}
+
+#refresh-btn {
+    background: #ff8800;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+#refresh-btn:hover {
+    background: #ff9b22;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivation Machine</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- Three dots menu -->
+    <div id="menu-btn" onclick="toggleMenu()">⋮</div>
+
+    <!-- Sidebar -->
+    <nav id="sidebar">
+        <button onclick="loadQuote()">Home</button>
+        <button onclick="loadQuote()">Quotes</button>
+        <button onclick="loadQuote()">About</button>
+        <button onclick="loadQuote()">More</button>
+    </nav>
+
+    <header>
+        <h1 id="main-title">game pine</h1>
+    </header>
+
+    <main>
+        <div id="quote-box">Press the button for motivation!</div>
+        <button id="refresh-btn" onclick="loadQuote()">Refresh Quote</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
